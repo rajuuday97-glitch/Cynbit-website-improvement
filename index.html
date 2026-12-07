@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Interactive contact form improvement prototype for Cynbit Technologies.">
+
+  <title>Contact Experience | Cynbit Improvement</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#home" class="logo">
+        <span class="logo-symbol">C</span>
+        <span>CYNBIT<span class="logo-dot">.</span></span>
+      </a>
+
+      <a href="#contact" class="nav-button">
+        Start a Project
+      </a>
+    </nav>
+  </header>
+
+  <main id="home">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">CONTACT EXPERIENCE 2.0</span>
+
+        <h1>
+          Let's Build Something
+          <span class="gradient-text">Extraordinary.</span>
+        </h1>
+
+        <p class="hero-description">
+          Tell us about your project, challenges, and goals.
+          Experience a simpler, clearer way to start
+          your next digital journey.
+        </p>
+
+        <a href="#contact" class="primary-button">
+          Share Your Project
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Main Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container contact-grid">
+
+        <!-- Information Panel -->
+        <aside class="info-panel">
+          <span class="eyebrow">LET'S CONNECT</span>
+
+          <h2>
+            Your Vision.
+            <span class="gradient-text">Our Expertise.</span>
+          </h2>
+
+          <p>
+            From AI automation to custom software,
+            every great solution begins with a conversation.
+          </p>
+
+          <div class="feature-list">
+            <div class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                &#10003;
+              </span>
+              <div>
+                <h3>Guided Inquiry</h3>
+                <p>
+                  Provide the right details without confusion.
+                </p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                &#10003;
+              </span>
+              <div>
+                <h3>Instant Validation</h3>
+                <p>
+                  Identify input mistakes before submission.
+                </p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                &#10003;
+              </span>
+              <div>
+                <h3>Mobile Friendly</h3>
+                <p>
+                  A smooth experience across screen sizes.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <h3>Prefer email?</h3>
+            <a href="mailto:opportunities@cynbit.in">
+              opportunities@cynbit.in
+            </a>
+          </div>
+        </aside>
+
+        <!-- Interactive Contact Form -->
+        <div class="form-card">
+          <div class="form-heading">
+            <span class="form-badge">PROJECT INQUIRY</span>
+            <h2>Tell us about your idea</h2>
+            <p>
+              Fields marked * are required.
+            </p>
+          </div>
+
+          <form id="contactForm" novalidate>
+
+            <div class="form-row">
+
+              <div class="form-group">
+                <label for="fullName">
+                  Full Name *
+                </label>
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  placeholder="Your full name"
+                  autocomplete="name"
+                  minlength="2"
+                  maxlength="80"
+                  aria-describedby="nameError"
+                  required
+                >
+                <small id="nameError"
+                       class="error-message"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="email">
+                  Email Address *
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  maxlength="254"
+                  aria-describedby="emailError"
+                  required
+                >
+                <small id="emailError"
+                       class="error-message"></small>
+              </div>
+
+            </div>
+
+            <div class="form-row">
+
+              <div class="form-group">
+                <label for="phone">
+                  Phone Number (Optional)
+                </label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="+91 9876543210"
+                  autocomplete="tel"
+                  aria-describedby="phoneError"
+                >
+                <small id="phoneError"
+                       class="error-message"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="company">
+                  Company Name (Optional)
+                </label>
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  placeholder="Your company"
+                  maxlength="100"
+                >
+              </div>
+
+            </div>
+
+            <div class="form-group">
+              <label for="service">
+                Service Interested In *
+              </label>
+
+              <select id="service"
+                      name="service"
+                      aria-describedby="serviceError"
+                      required>
+                <option value="">
+                  Select a service
+                </option>
+                <option value="ai">
+                  AI & Automation
+                </option>
+                <option value="web">
+                  Web Development
+                </option>
+                <option value="mobile">
+                  Mobile App Development
+                </option>
+                <option value="cloud">
+                  Cloud Solutions
+                </option>
+                <option value="other">
+                  Other
+                </option>
+              </select>
+
+              <small id="serviceError"
+                     class="error-message"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="budget">
+                Estimated Budget (Optional)
+              </label>
+
+              <select id="budget" name="budget">
+                <option value="">
+                  Select a budget range
+                </option>
+                <option value="discuss">
+                  Let's discuss
+                </option>
+                <option value="under-50k">
+                  Under ₹50,000
+                </option>
+                <option value="50k-2l">
+                  ₹50,000 - ₹2,00,000
+                </option>
+                <option value="above-2l">
+                  Above ₹2,00,000
+                </option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">
+                Project Description *
+              </label>
+
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                minlength="20"
+                maxlength="1000"
+                placeholder="Describe your project, goals, and requirements..."
+                aria-describedby="messageError messageCounter"
+                required
+              ></textarea>
+
+              <div class="field-footer">
+                <small id="messageError"
+                       class="error-message"></small>
+
+                <small id="messageCounter"
+                       class="character-counter">
+                  0 / 1000 characters
+                </small>
+              </div>
+            </div>
+
+            <div class="form-group checkbox-group">
+              <input
+                type="checkbox"
+                id="consent"
+                name="consent"
+                aria-describedby="consentError"
+                required
+              >
+
+              <label for="consent">
+                I agree to provide these details for
+                this demonstration.
+              </label>
+            </div>
+
+            <small id="consentError"
+                   class="error-message"></small>
+
+            <button type="submit"
+                    id="submitBtn"
+                    class="submit-button">
+              Validate My Inquiry
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+
+            <p class="form-note">
+              Prototype only. This form validates inputs
+              locally and does not send information to Cynbit.
+            </p>
+
+            <div id="formStatus"
+                 class="form-status"
+                 role="status"
+                 aria-live="polite"></div>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Improvement Highlights -->
+    <section class="improvements">
+      <div class="container">
+        <span class="eyebrow">DESIGN IMPROVEMENTS</span>
+
+        <h2>Built for a Better Experience</h2>
+
+        <div class="improvement-grid">
+
+          <article class="improvement-card">
+            <div class="card-icon" aria-hidden="true">
+              01
+            </div>
+            <h3>Smart Validation</h3>
+            <p>
+              Clear feedback helps users correct
+              invalid or missing information.
+            </p>
+          </article>
+
+          <article class="improvement-card">
+            <div class="card-icon" aria-hidden="true">
+              02
+            </div>
+            <h3>Responsive Layout</h3>
+            <p>
+              A layout designed for desktop,
+              tablet, and mobile visitors.
+            </p>
+          </article>
+
+          <article class="improvement-card">
+            <div class="card-icon" aria-hidden="true">
+              03
+            </div>
+            <h3>Helpful Feedback</h3>
+            <p>
+              Character counting and form status
+              improve clarity and usability.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>
+        Cynbit Contact Experience Improvement
+      </p>
+      <p>
+        Independent technical assessment prototype.
+        Not an official Cynbit website.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
